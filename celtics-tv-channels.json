@@ -631,7 +631,17 @@
           "source": "https://www.skysports.com/nba/news/13599587/nba-on-sky-sports-dates-schedule-uk-start-times-and-how-to-watch-or-stream-live-regular-season-and-playoff-action"
         }
       ]
+    },
+    "2026-12-05|Detroit Pistons": {
+      "channels": [
+        {
+          "name": "Sky Sports",
+          "region": "UK",
+          "status": "Broadcaster listed; specific channel unknown",
+          "source": "https://www.skysports.com/nba/news/13599587/nba-on-sky-sports-dates-schedule-uk-start-times-and-how-to-watch-or-stream-live-regular-season-and-playoff-action"
+        }
+      ]
     }
   },
-  "lastAutoRefresh": "2026-11-27T16:53:11.377502+00:00"
+  "lastAutoRefresh": "2026-11-28T15:44:01.245306+00:00"
 }
