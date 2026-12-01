@@ -228,32 +228,18 @@
     "401873093": {
       "videos": [
         {
-          "youtubeId": "hpRGynalz0Y",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 993,
-          "providerUrl": "https://www.youtube.com/watch?v=hpRGynalz0Y"
-        },
-        {
-          "youtubeId": "6-PWjLdcXS4",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 1052,
-          "providerUrl": "https://www.youtube.com/watch?v=6-PWjLdcXS4"
-        },
-        {
-          "youtubeId": "Y2soCn8zcUM",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 1047,
-          "providerUrl": "https://www.youtube.com/watch?v=Y2soCn8zcUM"
-        },
-        {
-          "youtubeId": "WsXXQwPmuvk",
-          "source": "YouTube highlights",
+          "youtubeId": "4y8FKixkDjA",
+          "source": "Official NFL YouTube",
           "category": "standard",
-          "durationSeconds": 899,
-          "providerUrl": "https://www.youtube.com/watch?v=WsXXQwPmuvk"
+          "durationSeconds": 722,
+          "providerUrl": "https://www.youtube.com/watch?v=4y8FKixkDjA"
+        },
+        {
+          "youtubeId": "gSWdSNw_3UE",
+          "source": "Official Patriots YouTube",
+          "category": "standard",
+          "durationSeconds": 300,
+          "providerUrl": "https://www.youtube.com/watch?v=gSWdSNw_3UE"
         }
       ]
     }
