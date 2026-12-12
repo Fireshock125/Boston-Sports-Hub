@@ -240,34 +240,6 @@
           "category": "standard",
           "durationSeconds": 300,
           "providerUrl": "https://www.youtube.com/watch?v=gSWdSNw_3UE"
-        },
-        {
-          "youtubeId": "C1jAriXV2Do",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 1221,
-          "providerUrl": "https://www.youtube.com/watch?v=C1jAriXV2Do"
-        },
-        {
-          "youtubeId": "Y2soCn8zcUM",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 1047,
-          "providerUrl": "https://www.youtube.com/watch?v=Y2soCn8zcUM"
-        },
-        {
-          "youtubeId": "HvTcd9UziYQ",
-          "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 1230,
-          "providerUrl": "https://www.youtube.com/watch?v=HvTcd9UziYQ"
-        },
-        {
-          "youtubeId": "WsXXQwPmuvk",
-          "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 899,
-          "providerUrl": "https://www.youtube.com/watch?v=WsXXQwPmuvk"
         }
       ]
     },
@@ -300,34 +272,6 @@
           "category": "standard",
           "durationSeconds": 221,
           "providerUrl": "https://www.youtube.com/watch?v=nQxnVavm1wg"
-        },
-        {
-          "youtubeId": "qRajqTcOFhw",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 1230,
-          "providerUrl": "https://www.youtube.com/watch?v=qRajqTcOFhw"
-        },
-        {
-          "youtubeId": "hdqF11JTVZQ",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 1525,
-          "providerUrl": "https://www.youtube.com/watch?v=hdqF11JTVZQ"
-        },
-        {
-          "youtubeId": "iSh_Mp9LSWs",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 1136,
-          "providerUrl": "https://www.youtube.com/watch?v=iSh_Mp9LSWs"
-        },
-        {
-          "youtubeId": "kJ3eKcsPUl8",
-          "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 1680,
-          "providerUrl": "https://www.youtube.com/watch?v=kJ3eKcsPUl8"
         }
       ]
     },
@@ -341,32 +285,11 @@
           "providerUrl": "https://www.youtube.com/watch?v=79_H9Smw_rM"
         },
         {
-          "youtubeId": "79_H9Smw_rM",
-          "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 722,
-          "providerUrl": "https://www.youtube.com/watch?v=79_H9Smw_rM"
-        },
-        {
           "youtubeId": "jQHj3GJuVxE",
-          "source": "YouTube highlights",
+          "source": "Official Patriots YouTube",
           "category": "standard",
           "durationSeconds": 341,
           "providerUrl": "https://www.youtube.com/watch?v=jQHj3GJuVxE"
-        },
-        {
-          "youtubeId": "1h7tYm5VN4k",
-          "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 298,
-          "providerUrl": "https://www.youtube.com/watch?v=1h7tYm5VN4k"
-        },
-        {
-          "youtubeId": "UHLFQcwy99w",
-          "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 1072,
-          "providerUrl": "https://www.youtube.com/watch?v=UHLFQcwy99w"
         }
       ]
     }
