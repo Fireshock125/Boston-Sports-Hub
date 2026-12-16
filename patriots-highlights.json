@@ -279,34 +279,6 @@
           "category": "standard",
           "durationSeconds": 221,
           "providerUrl": "https://www.youtube.com/watch?v=nQxnVavm1wg"
-        },
-        {
-          "youtubeId": "qRajqTcOFhw",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 1230,
-          "providerUrl": "https://www.youtube.com/watch?v=qRajqTcOFhw"
-        },
-        {
-          "youtubeId": "guK0xdjczXc",
-          "source": "YouTube highlights",
-          "category": "extended",
-          "durationSeconds": 1670,
-          "providerUrl": "https://www.youtube.com/watch?v=guK0xdjczXc"
-        },
-        {
-          "youtubeId": "iSh_Mp9LSWs",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 1136,
-          "providerUrl": "https://www.youtube.com/watch?v=iSh_Mp9LSWs"
-        },
-        {
-          "youtubeId": "hdqF11JTVZQ",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 1525,
-          "providerUrl": "https://www.youtube.com/watch?v=hdqF11JTVZQ"
         }
       ]
     },
@@ -332,34 +304,6 @@
           "category": "standard",
           "durationSeconds": 341,
           "providerUrl": "https://www.youtube.com/watch?v=jQHj3GJuVxE"
-        },
-        {
-          "youtubeId": "X2k7jv-l6-k",
-          "source": "YouTube highlights",
-          "category": "extended",
-          "durationSeconds": 1759,
-          "providerUrl": "https://www.youtube.com/watch?v=X2k7jv-l6-k"
-        },
-        {
-          "youtubeId": "CslPPIyO1zg",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 966,
-          "providerUrl": "https://www.youtube.com/watch?v=CslPPIyO1zg"
-        },
-        {
-          "youtubeId": "0gzCucnKQMo",
-          "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 1228,
-          "providerUrl": "https://www.youtube.com/watch?v=0gzCucnKQMo"
-        },
-        {
-          "youtubeId": "hKrKe3-2tw8",
-          "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 1076,
-          "providerUrl": "https://www.youtube.com/watch?v=hKrKe3-2tw8"
         }
       ]
     }
