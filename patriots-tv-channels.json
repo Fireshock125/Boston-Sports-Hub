@@ -88,6 +88,18 @@
           "name": "ESPN",
           "region": "USA",
           "source": "https://www.patriots.com/news/patriots-announce-2026-schedule"
+        },
+        {
+          "name": "Sky Sports NFL",
+          "region": "UK",
+          "status": "Game-specific source listing",
+          "source": "https://www.skysports.com/nfl/news/13582747/nfl-2026-season-live-on-sky-sports-fixtures-kick-off-times-tv-channel-for-games-this-week-and-weekend"
+        },
+        {
+          "name": "Sky Sports Main Event",
+          "region": "UK",
+          "status": "Game-specific source listing",
+          "source": "https://www.skysports.com/nfl/news/13582747/nfl-2026-season-live-on-sky-sports-fixtures-kick-off-times-tv-channel-for-games-this-week-and-weekend"
         }
       ]
     },
@@ -108,5 +120,5 @@
       ]
     }
   },
-  "lastAutoRefresh": "2026-12-15T02:34:05.282741+00:00"
+  "lastAutoRefresh": "2026-12-16T02:35:50.332923+00:00"
 }
