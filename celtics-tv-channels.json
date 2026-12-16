@@ -671,7 +671,17 @@
           "source": "https://www.skysports.com/nba/news/13599587/nba-on-sky-sports-dates-schedule-uk-start-times-and-how-to-watch-or-stream-live-regular-season-and-playoff-action"
         }
       ]
+    },
+    "2027-02-28|Minnesota Timberwolves": {
+      "channels": [
+        {
+          "name": "Sky Sports",
+          "region": "UK",
+          "status": "Broadcaster listed; specific channel unknown",
+          "source": "https://www.skysports.com/nba/news/13599587/nba-on-sky-sports-dates-schedule-uk-start-times-and-how-to-watch-or-stream-live-regular-season-and-playoff-action"
+        }
+      ]
     }
   },
-  "lastAutoRefresh": "2026-12-15T02:23:43.402261+00:00"
+  "lastAutoRefresh": "2026-12-16T02:30:17.347446+00:00"
 }
