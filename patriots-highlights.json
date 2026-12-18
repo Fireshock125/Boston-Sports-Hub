@@ -279,6 +279,34 @@
           "category": "standard",
           "durationSeconds": 221,
           "providerUrl": "https://www.youtube.com/watch?v=nQxnVavm1wg"
+        },
+        {
+          "youtubeId": "qRajqTcOFhw",
+          "source": "YouTube highlights",
+          "category": "full",
+          "durationSeconds": 1230,
+          "providerUrl": "https://www.youtube.com/watch?v=qRajqTcOFhw"
+        },
+        {
+          "youtubeId": "guK0xdjczXc",
+          "source": "YouTube highlights",
+          "category": "extended",
+          "durationSeconds": 1670,
+          "providerUrl": "https://www.youtube.com/watch?v=guK0xdjczXc"
+        },
+        {
+          "youtubeId": "hdqF11JTVZQ",
+          "source": "YouTube highlights",
+          "category": "full",
+          "durationSeconds": 1525,
+          "providerUrl": "https://www.youtube.com/watch?v=hdqF11JTVZQ"
+        },
+        {
+          "youtubeId": "iSh_Mp9LSWs",
+          "source": "YouTube highlights",
+          "category": "full",
+          "durationSeconds": 1136,
+          "providerUrl": "https://www.youtube.com/watch?v=iSh_Mp9LSWs"
         }
       ]
     },
@@ -304,6 +332,34 @@
           "category": "standard",
           "durationSeconds": 341,
           "providerUrl": "https://www.youtube.com/watch?v=jQHj3GJuVxE"
+        },
+        {
+          "youtubeId": "X2k7jv-l6-k",
+          "source": "YouTube highlights",
+          "category": "extended",
+          "durationSeconds": 1759,
+          "providerUrl": "https://www.youtube.com/watch?v=X2k7jv-l6-k"
+        },
+        {
+          "youtubeId": "wr7kLpE-UmE",
+          "source": "YouTube highlights",
+          "category": "standard",
+          "durationSeconds": 1084,
+          "providerUrl": "https://www.youtube.com/watch?v=wr7kLpE-UmE"
+        },
+        {
+          "youtubeId": "gUUFweqTBr4",
+          "source": "YouTube highlights",
+          "category": "standard",
+          "durationSeconds": 987,
+          "providerUrl": "https://www.youtube.com/watch?v=gUUFweqTBr4"
+        },
+        {
+          "youtubeId": "Lur2T4ASuXg",
+          "source": "YouTube highlights",
+          "category": "standard",
+          "durationSeconds": 1559,
+          "providerUrl": "https://www.youtube.com/watch?v=Lur2T4ASuXg"
         }
       ]
     }
