@@ -118,7 +118,39 @@
           "source": "https://www.skysports.com/nfl/news/13582747/nfl-2026-season-live-on-sky-sports-fixtures-kick-off-times-tv-channel-for-games-this-week-and-weekend"
         }
       ]
+    },
+    "2026-10-18|New York Jets": {
+      "channels": [
+        {
+          "name": "Sky Sports NFL",
+          "region": "UK",
+          "status": "Game-specific source listing",
+          "source": "https://www.skysports.com/nfl/news/13582747/nfl-2026-season-live-on-sky-sports-fixtures-kick-off-times-tv-channel-for-games-this-week-and-weekend"
+        },
+        {
+          "name": "Sky Sports Main Event",
+          "region": "UK",
+          "status": "Game-specific source listing",
+          "source": "https://www.skysports.com/nfl/news/13582747/nfl-2026-season-live-on-sky-sports-fixtures-kick-off-times-tv-channel-for-games-this-week-and-weekend"
+        }
+      ]
+    },
+    "2026-12-27|New York Jets": {
+      "channels": [
+        {
+          "name": "Sky Sports NFL",
+          "region": "UK",
+          "status": "Game-specific source listing",
+          "source": "https://www.skysports.com/nfl/news/13582747/nfl-2026-season-live-on-sky-sports-fixtures-kick-off-times-tv-channel-for-games-this-week-and-weekend"
+        },
+        {
+          "name": "Sky Sports Main Event",
+          "region": "UK",
+          "status": "Game-specific source listing",
+          "source": "https://www.skysports.com/nfl/news/13582747/nfl-2026-season-live-on-sky-sports-fixtures-kick-off-times-tv-channel-for-games-this-week-and-weekend"
+        }
+      ]
     }
   },
-  "lastAutoRefresh": "2026-12-22T14:31:55.529276+00:00"
+  "lastAutoRefresh": "2026-12-22T23:29:52.970909+00:00"
 }
