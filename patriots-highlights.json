@@ -304,34 +304,6 @@
           "category": "standard",
           "durationSeconds": 341,
           "providerUrl": "https://www.youtube.com/watch?v=jQHj3GJuVxE"
-        },
-        {
-          "youtubeId": "X2k7jv-l6-k",
-          "source": "YouTube highlights",
-          "category": "extended",
-          "durationSeconds": 1759,
-          "providerUrl": "https://www.youtube.com/watch?v=X2k7jv-l6-k"
-        },
-        {
-          "youtubeId": "zAtvDElLJPM",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 1156,
-          "providerUrl": "https://www.youtube.com/watch?v=zAtvDElLJPM"
-        },
-        {
-          "youtubeId": "gUUFweqTBr4",
-          "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 987,
-          "providerUrl": "https://www.youtube.com/watch?v=gUUFweqTBr4"
-        },
-        {
-          "youtubeId": "hKrKe3-2tw8",
-          "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 1076,
-          "providerUrl": "https://www.youtube.com/watch?v=hKrKe3-2tw8"
         }
       ]
     },
@@ -345,32 +317,18 @@
           "providerUrl": "https://www.youtube.com/watch?v=LLFvKvSSZBs"
         },
         {
-          "youtubeId": "ews56MUXo0w",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 1633,
-          "providerUrl": "https://www.youtube.com/watch?v=ews56MUXo0w"
-        },
-        {
-          "youtubeId": "7j7uDx5bzy8",
-          "source": "YouTube highlights",
+          "youtubeId": "agAPi9zVBdg",
+          "source": "Official Patriots YouTube",
           "category": "standard",
-          "durationSeconds": 1598,
-          "providerUrl": "https://www.youtube.com/watch?v=7j7uDx5bzy8"
+          "durationSeconds": 929,
+          "providerUrl": "https://www.youtube.com/watch?v=agAPi9zVBdg"
         },
         {
-          "youtubeId": "SqoRwSGE9YM",
-          "source": "YouTube highlights",
+          "youtubeId": "fK4ZuLKupkQ",
+          "source": "Official Patriots YouTube",
           "category": "standard",
-          "durationSeconds": 892,
-          "providerUrl": "https://www.youtube.com/watch?v=SqoRwSGE9YM"
-        },
-        {
-          "youtubeId": "SnsMwkL5MUc",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 631,
-          "providerUrl": "https://www.youtube.com/watch?v=SnsMwkL5MUc"
+          "durationSeconds": 197,
+          "providerUrl": "https://www.youtube.com/watch?v=fK4ZuLKupkQ"
         }
       ]
     }
