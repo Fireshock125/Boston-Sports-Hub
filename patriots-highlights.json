@@ -345,13 +345,6 @@
           "providerUrl": "https://www.youtube.com/watch?v=fK4ZuLKupkQ"
         },
         {
-          "youtubeId": "3w4ZgKOEqc0",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 1241,
-          "providerUrl": "https://www.youtube.com/watch?v=3w4ZgKOEqc0"
-        },
-        {
           "youtubeId": "0yCYMfYrHx8",
           "source": "YouTube highlights",
           "category": "full",
@@ -359,11 +352,11 @@
           "providerUrl": "https://www.youtube.com/watch?v=0yCYMfYrHx8"
         },
         {
-          "youtubeId": "DMWtmeDQS2M",
+          "youtubeId": "3w4ZgKOEqc0",
           "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 1428,
-          "providerUrl": "https://www.youtube.com/watch?v=DMWtmeDQS2M"
+          "category": "full",
+          "durationSeconds": 1241,
+          "providerUrl": "https://www.youtube.com/watch?v=3w4ZgKOEqc0"
         },
         {
           "youtubeId": "ekXoPEpf78I",
@@ -371,6 +364,13 @@
           "category": "standard",
           "durationSeconds": 981,
           "providerUrl": "https://www.youtube.com/watch?v=ekXoPEpf78I"
+        },
+        {
+          "youtubeId": "qPLV8mtRfZs",
+          "source": "YouTube highlights",
+          "category": "standard",
+          "durationSeconds": 1072,
+          "providerUrl": "https://www.youtube.com/watch?v=qPLV8mtRfZs"
         }
       ]
     }
