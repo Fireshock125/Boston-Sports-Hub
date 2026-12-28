@@ -364,66 +364,24 @@
           "category": "standard",
           "durationSeconds": 197,
           "providerUrl": "https://www.youtube.com/watch?v=fK4ZuLKupkQ"
-        },
-        {
-          "youtubeId": "ekXoPEpf78I",
-          "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 981,
-          "providerUrl": "https://www.youtube.com/watch?v=ekXoPEpf78I"
-        },
-        {
-          "youtubeId": "YSBMqKN7H34",
-          "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 1333,
-          "providerUrl": "https://www.youtube.com/watch?v=YSBMqKN7H34"
-        },
-        {
-          "youtubeId": "3w4ZgKOEqc0",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 1241,
-          "providerUrl": "https://www.youtube.com/watch?v=3w4ZgKOEqc0"
-        },
-        {
-          "youtubeId": "Pck0869SE1o",
-          "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 1040,
-          "providerUrl": "https://www.youtube.com/watch?v=Pck0869SE1o"
         }
       ]
     },
     "401873151": {
       "videos": [
         {
-          "youtubeId": "mETlm5Kr5QA",
-          "source": "YouTube highlights",
-          "category": "standard",
-          "durationSeconds": 1285,
-          "providerUrl": "https://www.youtube.com/watch?v=mETlm5Kr5QA"
-        },
-        {
           "youtubeId": "YRPa8wMpGJ8",
-          "source": "YouTube highlights",
+          "source": "Official NFL YouTube",
           "category": "standard",
           "durationSeconds": 703,
           "providerUrl": "https://www.youtube.com/watch?v=YRPa8wMpGJ8"
         },
         {
-          "youtubeId": "L3d8uRKZHUg",
-          "source": "YouTube highlights",
-          "category": "full",
-          "durationSeconds": 297,
-          "providerUrl": "https://www.youtube.com/watch?v=L3d8uRKZHUg"
-        },
-        {
-          "youtubeId": "qqOH6IWHj9I",
-          "source": "YouTube highlights",
+          "youtubeId": "jv3mMxg_GZI",
+          "source": "Official Patriots YouTube",
           "category": "standard",
-          "durationSeconds": 1611,
-          "providerUrl": "https://www.youtube.com/watch?v=qqOH6IWHj9I"
+          "durationSeconds": 703,
+          "providerUrl": "https://www.youtube.com/watch?v=jv3mMxg_GZI"
         }
       ]
     }
