@@ -691,7 +691,17 @@
           "source": "https://www.skysports.com/nba/news/13599587/nba-on-sky-sports-dates-schedule-uk-start-times-and-how-to-watch-or-stream-live-regular-season-and-playoff-action"
         }
       ]
+    },
+    "2027-03-14|New York Knicks": {
+      "channels": [
+        {
+          "name": "Sky Sports",
+          "region": "UK",
+          "status": "Broadcaster listed; specific channel unknown",
+          "source": "https://www.skysports.com/nba/news/13599587/nba-on-sky-sports-dates-schedule-uk-start-times-and-how-to-watch-or-stream-live-regular-season-and-playoff-action"
+        }
+      ]
     }
   },
-  "lastAutoRefresh": "2026-12-29T15:17:57.277660+00:00"
+  "lastAutoRefresh": "2026-12-29T23:49:32.110650+00:00"
 }
